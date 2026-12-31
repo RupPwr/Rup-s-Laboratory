@@ -7,7 +7,6 @@
             navLinks.classList.toggle('active');
             mobileMenuBtn.setAttribute('aria-expanded', navLinks.classList.contains('active'));
         });
-        
         // Close mobile menu when clicking a link
         document.querySelectorAll('.nav-links a').forEach(link => {
             link.addEventListener('click', () => {
@@ -49,18 +48,7 @@
         // Add scroll effect to header
         window.addEventListener('scroll', () => {
             const header = document.querySelector('header');
-            const currentScroll = window.pageYOffset;
-            
-            if(currentScroll > 100) {
-                header.style.backgroundColor = 'rgba(23, 23, 23, 0.98)';
-                header.style.backdropFilter = 'blur(10px)';
-                header.style.boxShadow = '0 4px 20px rgba(0, 0, 0, 0.3)';
-            } else {
-                header.style.backgroundColor = 'var(--secondary-black)';
-                header.style.backdropFilter = 'none';
-                header.style.boxShadow = '0 4px 12px rgba(0, 0, 0, 0.1)';
-            }
-            
+            header.classList.toggle('scrolled', window.pageYOffset > 100);
         });
         
         // Gallery tab switching function
