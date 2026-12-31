@@ -721,6 +721,13 @@
             padding: 40px 30px;
             width: 300px;
             transition: var(--transition);
+            display: flex;
+            flex-direction: column;
+        }
+
+        .download-card .btn {
+            align-self: center;
+            margin-top: auto;
         }
 
         .download-card:hover {
